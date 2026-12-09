@@ -1,0 +1,13 @@
+{
+  "h5MirrorPool": [
+    "https://hxdplay.in"
+  ],
+  "cdnMirrorPool": [],
+  "version": 1,
+  "apiPool": [
+    "https://api.hxdplay.in/api"
+  ],
+  "apkUrl": null,
+  "liveRelayPool": [],
+  "updatedAt": "2026-12-09T03:44:34Z"
+}
